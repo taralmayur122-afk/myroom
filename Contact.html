@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="pot.css">
+</head>
+
+<body>
+    <section id="contact">
+        <div class="contact-wrapper">
+            <span class="section-tag">Get in touch</span>
+            <h2 class="section-title">Let's build something together</h2>
+            <p class="section-sub" style="margin: 0 auto 0;">Have a project in mind? I'd love to hear about it. Send me
+                a
+                message and I'll get back within 24 hours.</p>
+            <div class="contact-card">
+                <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Your name" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="you@email.com" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service needed</label>
+                        <select id="service">
+                            <option value="">Select a service…</option>
+                            <option>UI/UX Design</option>
+                            <option>Front-End Development</option>
+                            <option>Full-Stack Development</option>
+                            <option>Mobile Design</option>
+                            <option>UX Audit</option>
+                            <option>Product Strategy</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Tell me about your project, timeline, and budget…"
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send message →</button>
+                </form>
+            </div>
+            <div class="contact-links">
+                <a href="mailto:alex@example.com" class="contact-link">📧 alex@example.com</a>
+                <a href="#" class="contact-link">💼 LinkedIn</a>
+                <a href="#" class="contact-link">🐙 GitHub</a>
+                <a href="#" class="contact-link">🐦 Twitter</a>
+            </div>
+        </div>
+    </section>
+    <script src="pot.js"></script>
+</body>
+
+</html>
